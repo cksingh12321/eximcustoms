@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supply Chain Cost Estimator — EximCustoms</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Exim<span>Customs</span></a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="lanes.html">Trade Lanes</a>
+      <a href="legal.html">Legal Hub</a>
+      <a href="hsn.html">HSN</a>
+      <a href="duty.html">Duty &amp; Rates</a>
+      <a href="cost.html" class="active">Cost</a>
+      <a href="ports.html">Ports</a>
+      <a href="cha.html">CHAs</a>
+      <a href="consultants.html">Consultants</a>
+    </nav>
+    <div class="header-cta"><a class="btn btn-primary" href="#">Get Pro</a></div>
+  </div>
+</header>
+
+<section style="background:var(--navy);color:#fff;padding:40px 0;">
+  <div class="wrap">
+    <h1 style="margin:0 0 8px;">Supply Chain Cost Estimator</h1>
+    <p style="color:#cfd8e3;margin:0;">End-to-end landed cost — freight, insurance, CHA fee, port handling, duties, transport, warehousing.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid" style="grid-template-columns: 320px 1fr;gap:24px;">
+      <!-- Input panel -->
+      <div class="card">
+        <h3>Shipment inputs</h3>
+        <div style="display:grid;gap:10px;margin-top:12px;font-size:14px;">
+          <div><label>Trade direction</label><select style="width:100%;padding:8px;"><option>Import</option><option>Export</option></select></div>
+          <div><label>HSN code</label><input style="width:100%;padding:8px;" value="8507.60"/></div>
+          <div><label>Origin port</label><input style="width:100%;padding:8px;" value="Shenzhen"/></div>
+          <div><label>Destination port</label><input style="width:100%;padding:8px;" value="JNPT (Nhava Sheva)"/></div>
+          <div><label>Final delivery city</label><input style="width:100%;padding:8px;" value="Pune"/></div>
+          <div><label>Mode</label><select style="width:100%;padding:8px;"><option>Sea — FCL 20'</option><option>Sea — FCL 40'</option><option>Sea — LCL</option><option>Air</option><option>Road / Land</option></select></div>
+          <div><label>INCO term</label><select style="width:100%;padding:8px;"><option>CIF</option><option>FOB</option><option>EXW</option><option>DAP</option><option>DDP</option></select></div>
+          <div><label>FOB value (USD)</label><input style="width:100%;padding:8px;" value="50,000"/></div>
+          <div><label>Weight / Volume</label><input style="width:100%;padding:8px;" value="14 MT / 18 CBM"/></div>
+          <div><label>Warehouse days</label><input style="width:100%;padding:8px;" value="7"/></div>
+          <a class="btn btn-primary" href="#" style="margin-top:6px;">Recalculate</a>
+        </div>
+      </div>
+
+      <!-- Output panel -->
+      <div>
+        <div class="grid grid-3" style="margin-bottom:18px;">
+          <div class="card"><p style="color:var(--muted);font-size:13px;margin:0;">FOB value</p><h3 style="font-size:22px;margin:6px 0 0;">₹ 41,71,000</h3></div>
+          <div class="card"><p style="color:var(--muted);font-size:13px;margin:0;">Total duty</p><h3 style="font-size:22px;margin:6px 0 0;">₹ 17,30,460</h3></div>
+          <div class="card"><p style="color:var(--muted);font-size:13px;margin:0;">Landed cost</p><h3 style="font-size:22px;margin:6px 0 0;color:var(--green);">₹ 65,68,560</h3></div>
+        </div>
+
+        <div class="card">
+          <h3>Detailed cost breakdown</h3>
+          <div style="margin-top:14px;">
+            <p style="margin:18px 0 6px;color:var(--navy);font-weight:700;">A. Origin &amp; freight</p>
+            <div class="cost-row"><span>FOB value</span><span>₹ 41,71,000</span></div>
+            <div class="cost-row"><span>Origin handling (Shenzhen)</span><span>₹ 12,500</span></div>
+            <div class="cost-row"><span>Ocean freight (20' FCL)</span><span>₹ 1,85,000</span></div>
+            <div class="cost-row"><span>Marine insurance (1.1%)</span><span>₹ 22,400</span></div>
+            <div class="cost-row"><span>BAF / CAF surcharges</span><span>₹ 9,800</span></div>
+
+            <p style="margin:22px 0 6px;color:var(--navy);font-weight:700;">B. Customs duty (CBIC)</p>
+            <div class="cost-row"><span>BCD @ 15%</span><span>₹ 6,82,500</span></div>
+            <div class="cost-row"><span>SWS @ 10% (on BCD)</span><span>₹ 68,250</span></div>
+            <div class="cost-row"><span>IGST @ 18%</span><span>₹ 9,79,710</span></div>
+            <div class="cost-row"><span>Compensation cess</span><span>NIL</span></div>
+            <div class="cost-row"><span>Anti-dumping / safeguard</span><span>NIL</span></div>
+
+            <p style="margin:22px 0 6px;color:var(--navy);font-weight:700;">C. Port &amp; CHA charges</p>
+            <div class="cost-row"><span>Terminal handling (THC) — JNPT</span><span>₹ 18,500</span></div>
+            <div class="cost-row"><span>CFS handling &amp; destuffing</span><span>₹ 14,200</span></div>
+            <div class="cost-row"><span>Port wharfage &amp; AAI charges</span><span>₹ 9,300</span></div>
+            <div class="cost-row"><span>CHA professional fee</span><span>₹ 9,500</span></div>
+            <div class="cost-row"><span>Examination, weighment, docs</span><span>₹ 3,800</span></div>
+
+            <p style="margin:22px 0 6px;color:var(--navy);font-weight:700;">D. Inland &amp; warehousing</p>
+            <div class="cost-row"><span>Bonded warehouse (7 days @ ₹1,571/day)</span><span>₹ 11,000</span></div>
+            <div class="cost-row"><span>Inland transport JNPT → Pune (1×20')</span><span>₹ 18,200</span></div>
+            <div class="cost-row"><span>Last-mile unloading &amp; insurance</span><span>₹ 5,400</span></div>
+
+            <div class="cost-row total"><span>Landed cost in Pune warehouse</span><span>₹ 65,68,560</span></div>
+            <p style="margin-top:12px;color:var(--muted);font-size:13px;">Effective uplift over FOB: <strong>57.5%</strong> · Per-kg landed: ₹ 469.18</p>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:18px;">
+            <a class="btn btn-ghost" href="#">Save scenario</a>
+            <a class="btn btn-gold" href="#">Export to PDF</a>
+            <a class="btn btn-primary" href="#">Get CHA quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

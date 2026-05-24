@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Duty &amp; Rates — EximCustoms</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Exim<span>Customs</span></a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="lanes.html">Trade Lanes</a>
+      <a href="legal.html">Legal Hub</a>
+      <a href="hsn.html">HSN</a>
+      <a href="duty.html" class="active">Duty &amp; Rates</a>
+      <a href="cost.html">Cost</a>
+      <a href="ports.html">Ports</a>
+      <a href="cha.html">CHAs</a>
+      <a href="consultants.html">Consultants</a>
+    </nav>
+    <div class="header-cta"><a class="btn btn-primary" href="#">Get Pro</a></div>
+  </div>
+</header>
+
+<section style="background:var(--navy);color:#fff;padding:40px 0;">
+  <div class="wrap">
+    <h1 style="margin:0 0 8px;">Duty Calculator &amp; Rate Lookup</h1>
+    <p style="color:#cfd8e3;margin:0;">Live BCD, IGST, SWS, anti-dumping &amp; FTA preference — applied to your CIF value in seconds.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Calculator inputs</h3>
+        <div style="display:grid;gap:12px;margin-top:14px;">
+          <div><label>HSN code</label><input type="text" value="8507.60" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;"/></div>
+          <div><label>Country of origin</label><select style="width:100%;padding:10px;"><option>China</option><option>Vietnam (ASEAN-FTA)</option><option>UAE (CEPA)</option><option>Japan (CEPA)</option></select></div>
+          <div><label>CIF value (INR)</label><input type="text" value="45,50,000" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;"/></div>
+          <div><label>Quantity / UoM</label><input type="text" value="200 KGS" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;"/></div>
+          <a class="btn btn-primary" href="#" style="margin-top:8px;">Calculate landed duty</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Duty breakup — HSN 8507.60 (Li-ion battery)</h3>
+        <div class="cost-row"><span>Assessable value (CIF + 1%)</span><span>₹ 45,95,500</span></div>
+        <div class="cost-row"><span>Basic Customs Duty @ 15%</span><span>₹ 6,89,325</span></div>
+        <div class="cost-row"><span>Social Welfare Surcharge @ 10% (on BCD)</span><span>₹ 68,933</span></div>
+        <div class="cost-row"><span>IGST @ 18%</span><span>₹ 9,80,170</span></div>
+        <div class="cost-row"><span>Compensation cess</span><span>NIL</span></div>
+        <div class="cost-row"><span>Anti-dumping duty</span><span>NIL</span></div>
+        <div class="cost-row total"><span>Total duty payable</span><span>₹ 17,38,428</span></div>
+        <p style="margin-top:12px;color:var(--muted);font-size:13px;">Effective rate ~38.45%. Save 6.5% under ASEAN-FTA if origin shifts to Vietnam (valid CoO required).</p>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:40px;"><h2>Active anti-dumping &amp; safeguard duties</h2><a href="#">Full list (DGTR) →</a></div>
+    <table>
+      <thead>
+        <tr><th>HSN</th><th>Product</th><th>Origin</th><th>Type</th><th>Rate</th><th>Valid till</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2933.69</td><td>Melamine</td><td>China, EU, Iran, Indonesia</td><td>ADD</td><td>USD 471–1,162 / MT</td><td>30-Jun-2028</td></tr>
+        <tr><td>7210.30</td><td>Galvanized steel sheets</td><td>China, Vietnam, Korea</td><td>CVD</td><td>18.95%</td><td>14-Aug-2027</td></tr>
+        <tr><td>3907.69</td><td>PET resin</td><td>China, Iran, Indonesia</td><td>ADD</td><td>USD 90–235 / MT</td><td>31-Mar-2028</td></tr>
+        <tr><td>2811.22</td><td>Fumed silica</td><td>China, Korea</td><td>ADD</td><td>USD 1,108 / MT</td><td>30-Sep-2027</td></tr>
+      </tbody>
+    </table>
+
+    <div class="section-head" style="margin-top:40px;"><h2>Export incentives</h2></div>
+    <div class="grid grid-3">
+      <div class="card"><h3>RoDTEP</h3><p>Remission of duties &amp; taxes on exported products. Rate varies 0.3%–4.3% by HSN.</p></div>
+      <div class="card"><h3>Duty Drawback</h3><p>All Industry Rate or Brand Rate. Filed via Shipping Bill — credited to AD code account.</p></div>
+      <div class="card"><h3>EPCG / Advance Authorisation</h3><p>Duty-free capital goods or inputs against export obligation.</p></div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
